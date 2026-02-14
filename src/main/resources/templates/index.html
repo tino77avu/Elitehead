@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ELITE HEAD - La gorra que representa mentalidad, estilo y actitud. Diseñada para quienes marcan el ritmo.">
+    <title>ELITE HEAD - No todos piensan igual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar" style="position: fixed; top: 0; left: 0; right: 0; z-index: 10000;">
+        <div class="container">
+            <a href="#inicio" class="logo">
+                <img th:src="@{/images/Logo.png}" alt="ELITE HEAD Logo" class="logo-img">
+            </a>
+            <button class="menu-toggle" aria-label="Menú" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#esencia" class="nav-link">Esencia</a></li>
+                <li><a href="#valores" class="nav-link">Valores</a></li>
+                <li><a href="#colecciones" class="nav-link">Colecciones</a></li>
+                <li><a href="#comunidad" class="nav-link">Comunidad</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio" th:style="'background-image: url(' + @{/images/Inicio.png} + '); background-size: 120% auto; background-position: 0% 0%; background-repeat: no-repeat;'">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content" style="position: relative; z-index: 10; color: white;">
+            <h1 class="hero-title" style="color: #FFD700 !important; font-size: 4rem; margin-bottom: 1rem;">ELITE HEAD</h1>
+            <p class="hero-tagline" style="color: white !important; font-size: 2rem; margin-bottom: 1.5rem;">No todos piensan igual.</p>
+            <p class="hero-subtitle">La gorra que representa mentalidad, estilo y actitud.<br>
+            Diseñada para quienes marcan el ritmo, no para quienes lo siguen.</p>
+            <div class="hero-cta">
+                <a href="#colecciones" class="cta-primary">Explorar colección</a>
+                <a href="#esencia" class="cta-secondary">Conocer más</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Nuestra Esencia -->
+    <section class="esencia" id="esencia">
+        <div class="container">
+            <h2 class="section-title">Más que una gorra. Una mentalidad.</h2>
+            <div class="esencia-content">
+                <p class="esencia-text">
+                    <strong>ELITE HEAD</strong> nace de una idea simple pero poderosa:<br>
+                    la verdadera élite no se hereda, se construye.
+                </p>
+                <p class="esencia-text">
+                    Cada diseño representa visión, carácter y decisión.<br>
+                    No se trata de destacar por lujo, sino por identidad.
+                </p>
+                <p class="esencia-text">
+                    Usamos el búho como símbolo de inteligencia, enfoque y liderazgo.<br>
+                    Porque antes de destacar, hay que pensar diferente.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Valores de Marca -->
+    <section class="valores" id="valores">
+        <div class="container">
+            <div class="valores-grid">
+                <div class="valor-card">
+                    <div class="valor-icon">🧠</div>
+                    <h3 class="valor-title">MENTALIDAD</h3>
+                    <p class="valor-subtitle">Pensar primero. Decidir mejor.</p>
+                    <p class="valor-text">ELITE HEAD representa a quienes saben quiénes son y hacia dónde van.</p>
+                </div>
+                <div class="valor-card">
+                    <div class="valor-icon">✨</div>
+                    <h3 class="valor-title">ESTILO</h3>
+                    <p class="valor-subtitle">Diseños limpios, fuertes y atemporales.</p>
+                    <p class="valor-text">Nada sobra. Nada distrae.</p>
+                </div>
+                <div class="valor-card">
+                    <div class="valor-icon">🔥</div>
+                    <h3 class="valor-title">ACTITUD</h3>
+                    <p class="valor-subtitle">No seguimos tendencias.</p>
+                    <p class="valor-text">Creamos presencia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Colecciones -->
+    <section class="colecciones" id="colecciones">
+        <div class="container">
+            <h2 class="section-title">Colecciones ELITE HEAD</h2>
+            <p class="section-intro">
+                Cada colección está diseñada con un propósito claro:<br>
+                acompañarte en el día a día sin perder identidad.
+            </p>
+            <p class="section-intro">
+                Desde ediciones limitadas hasta modelos clásicos,<br>
+                todas nuestras gorras comparten un mismo estándar: calidad y carácter.
+            </p>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-badge">🔥 Más Vendido</div>
+                    <div class="product-image product-image-placeholder" style="background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%); display: flex; align-items: center; justify-content: center;">
+                        <span style="color: #FFD700; font-size: 3rem;">🧢</span>
+                    </div>
+                    <h3 class="product-name">ELITE HEAD – Signature Cap</h3>
+                    <p class="product-description">Diseño minimalista con identidad fuerte. Bordado EH de alta calidad.</p>
+                    <div class="product-features">
+                        <span class="feature">✓ Bordado frontal EH</span>
+                        <span class="feature">✓ Ajuste cómodo</span>
+                        <span class="feature">✓ Material resistente</span>
+                    </div>
+                    <div class="product-price">Desde $29.99</div>
+                    <a href="#producto-signature" class="product-cta">Ver detalles</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-badge">⭐ Nuevo</div>
+                    <div class="product-image product-image-placeholder" style="background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%); display: flex; align-items: center; justify-content: center;">
+                        <span style="color: #FFD700; font-size: 3rem;">🧢</span>
+                    </div>
+                    <h3 class="product-name">ELITE HEAD – Classic Cap</h3>
+                    <p class="product-description">Modelo clásico con diseño atemporal. Ideal para uso diario.</p>
+                    <div class="product-features">
+                        <span class="feature">✓ Diseño exclusivo</span>
+                        <span class="feature">✓ Uso urbano y casual</span>
+                        <span class="feature">✓ Estructura duradera</span>
+                    </div>
+                    <div class="product-price">Desde $34.99</div>
+                    <a href="#producto-classic" class="product-cta">Ver detalles</a>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-badge">⚡ Limitada</div>
+                    <div class="product-image product-image-placeholder" style="background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%); display: flex; align-items: center; justify-content: center;">
+                        <span style="color: #FFD700; font-size: 3rem;">🧢</span>
+                    </div>
+                    <h3 class="product-name">ELITE HEAD – Premium Cap</h3>
+                    <p class="product-description">Edición limitada con materiales premium. Exclusividad garantizada.</p>
+                    <div class="product-features">
+                        <span class="feature">✓ Edición limitada</span>
+                        <span class="feature">✓ Materiales premium</span>
+                        <span class="feature">✓ Diseño exclusivo</span>
+                    </div>
+                    <div class="product-price">Desde $39.99</div>
+                    <a href="#producto-premium" class="product-cta">Ver detalles</a>
+                </div>
+            </div>
+            
+            <div class="colecciones-cta">
+                <a href="#todas-las-gorras" class="cta-primary">Ver todas las gorras</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Personaliza tu Gorra -->
+    <section class="personaliza" id="personaliza">
+        <div class="container">
+            <h2 class="section-title">Hazla tuya</h2>
+            <p class="section-intro">
+                Creemos que el estilo también es personal.<br>
+                Por eso ofrecemos opciones de personalización para pedidos especiales.
+            </p>
+            <p class="section-intro">
+                Elige colores, combinaciones y detalles,<br>
+                y crea una gorra que represente exactamente quién eres.
+            </p>
+            <div class="personaliza-cta">
+                <a href="#solicitar-personalizacion" class="cta-primary">Solicitar personalización</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Comunidad -->
+    <section class="comunidad" id="comunidad">
+        <div class="container">
+            <h2 class="section-title">La comunidad ELITE</h2>
+            <p class="section-intro">
+                ELITE HEAD no es solo una marca,<br>
+                es una comunidad de personas que comparten visión y actitud.
+            </p>
+            <p class="section-intro">
+                Cada gorra cuenta una historia distinta,<br>
+                pero todas tienen algo en común: carácter.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sección: Envíos y Cambios -->
+    <section class="envios" id="envios">
+        <div class="container">
+            <h2 class="section-title">Compra con confianza</h2>
+            <div class="envios-content">
+                <p class="section-intro">
+                    Realizamos envíos a nivel nacional.<br>
+                    Trabajamos con procesos claros para que tu experiencia sea simple y segura.
+                </p>
+                <p class="section-intro">
+                    Si necesitas un cambio o tienes alguna consulta,<br>
+                    nuestro equipo está listo para ayudarte.
+                </p>
+            </div>
+            <div class="envios-features">
+                <div class="envio-feature">
+                    <span class="envio-icon">🚚</span>
+                    <h3>Envío Nacional</h3>
+                    <p>Entregas a todo el país</p>
+                </div>
+                <div class="envio-feature">
+                    <span class="envio-icon">↩️</span>
+                    <h3>Cambios Fáciles</h3>
+                    <p>Proceso simple y rápido</p>
+                </div>
+                <div class="envio-feature">
+                    <span class="envio-icon">✓</span>
+                    <h3>Garantía</h3>
+                    <p>Calidad asegurada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Preguntas Frecuentes -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3 class="faq-question">¿Las gorras son ajustables?</h3>
+                    <p class="faq-answer">Sí, todos nuestros modelos cuentan con sistema ajustable.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">¿Realizan envíos a todo el país?</h3>
+                    <p class="faq-answer">Sí, hacemos envíos a nivel nacional.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">¿Las gorras son ediciones limitadas?</h3>
+                    <p class="faq-answer">Algunos modelos sí. Lo indicamos claramente en cada producto.</p>
+                </div>
+                <div class="faq-item">
+                    <h3 class="faq-question">¿Puedo personalizar una gorra?</h3>
+                    <p class="faq-answer">Sí, ofrecemos personalización para pedidos especiales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ELITE HEAD</h3>
+                    <p>No todos piensan igual.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#colecciones">Colecciones</a></li>
+                        <li><a href="#comunidad">Comunidad</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>¿Tienes dudas? Contáctanos.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ELITE HEAD. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky CTA Mobile -->
+    <div class="sticky-cta-mobile">
+        <a href="#colecciones" class="sticky-cta-button">Explorar colección</a>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" target="_blank" class="floating-whatsapp" aria-label="Contactar por WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <!-- Floating Cotizar Button -->
+    <a href="#colecciones" class="floating-cotizar" aria-label="Cotizar">
+        <span class="cotizar-icon">💰</span>
+    </a>
+
+    <script th:src="@{/js/main.js}"></script>
+</body>
+</html>

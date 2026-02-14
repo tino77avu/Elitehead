@@ -1,0 +1,22 @@
+# Configuración para Netlify - ELITE HEAD
+# https://docs.netlify.com/configure-builds/file-based-configuration/
+
+[build]
+  publish = "public"
+  # No hace falta comando de build: es sitio estático
+
+# Encabezados opcionales para caché
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
